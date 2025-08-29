@@ -4,4 +4,4 @@
  * [Set 04](https://github.com/moolah-finance/stories/blob/main/set-04)
  * [Set 05 - Regulatory & Market Evolution](https://github.com/moolah-finance/stories/tree/main/set-05-regulatory-and-market-evolution)
  * [Set 06 - Emerging Tecnologies](https://github.com/moolah-finance/stories/tree/main/set-06-emerginging-technologies)
- * [Set 07](https://github.com/moolah-finance/stories)
+ * [Set 07 - Advanced Strategies for Crypto Trading](https://github.com/moolah-finance/stories/tree/main/set-07-advanced-strategies)
