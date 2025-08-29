@@ -1,4 +1,4 @@
- * [Set 01](https://github.com/moolah-finance/stories/blob/main/set-01)
+ * [Set 01 - Core Investment & AI Content](https://github.com/moolah-finance/stories/blob/main/set-01)
  * [Set 02](https://github.com/moolah-finance/stories/blob/main/set-02)
  * [Set 03](https://github.com/moolah-finance/stories/blob/main/set-03)
  * [Set 04](https://github.com/moolah-finance/stories/blob/main/set-04)
